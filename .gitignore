@@ -1,0 +1,7 @@
+# Arquivos .zip > 100 MB excedem o limite do Git padrão (conteúdo já extraído nas pastas)
+*.zip
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
